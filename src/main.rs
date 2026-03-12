@@ -4,6 +4,8 @@ fn main() {
 
     let mut range: String = String::new();
 
+    println!("Input number of iterations:");
+
     io::stdin()
         .read_line(&mut range)
         .expect("Failed to read line");
